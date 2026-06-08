@@ -70,6 +70,55 @@ section h3 {
   color: #0066cc;
 }
 
+.participants-section {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #eef3ff;
+  border-radius: 5px;
+  border: 1px solid #d0d7ff;
+}
+
+.participants-section p {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #1a237e;
+}
+
+.participants-list {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+  color: #333;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  padding: 6px 0;
+  color: #444;
+}
+
+.participant-item.none {
+  color: #666;
+}
+
+.participant-remove {
+  border: none;
+  background: transparent;
+  color: #c62828;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.participant-remove:hover {
+  color: #8e0000;
+}
+
 .activity-card p {
   margin-bottom: 8px;
 }
