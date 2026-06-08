@@ -13,7 +13,8 @@ document.addEventListener("DOMContentLoaded", () => {
       .replace(/'/g, "&#39;");
   }
 
-  // Function to fetch activities from API 
+
+  // Function to fetch activities from API
   async function fetchActivities() {
     try {
       const response = await fetch("/activities");
